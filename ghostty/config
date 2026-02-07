@@ -1,0 +1,51 @@
+# Ghostty config - Cursor Dark theme
+# Extracted from Cursor IDE's actual theme
+
+# Window transparency & blur (frosted glass effect)
+background-opacity = 0.75
+background-blur-radius = 30
+
+# Font settings (Hack Nerd Font for icons)
+font-family = Hack Nerd Font
+font-size = 13
+adjust-cell-height = 20%
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+shell-integration-features = no-cursor
+
+# Disable built-in theme to use custom colors
+theme = ""
+
+# Colors - Cursor Dark (extracted from Cursor IDE)
+background = 141414
+foreground = E4E4E4
+
+# Standard colors (from terminal.ansi* in Cursor theme)
+palette = 0=#242424
+palette = 1=#FC6B83
+palette = 2=#3FA266
+palette = 3=#D2943E
+palette = 4=#81A1C1
+palette = 5=#B48EAD
+palette = 6=#88C0D0
+palette = 7=#E4E4E4
+
+# Bright colors (from terminal.ansiBright* in Cursor theme)
+palette = 8=#505050
+palette = 9=#FC6B83
+palette = 10=#70B489
+palette = 11=#F1B467
+palette = 12=#87A6C4
+palette = 13=#B48EAD
+palette = 14=#88C0D0
+palette = 15=#E4E4E4
+
+# Selection
+selection-background = 404040
+selection-foreground = E4E4E4
+
+# Window chrome
+window-padding-x = 8
+window-padding-y = 8
